@@ -1,0 +1,12 @@
+streamlit==1.40.0
+sentence-transformers==2.7.0
+chromadb==0.4.22
+numpy==1.26.4
+pydantic==2.8.0
+
+# Dev tools
+black==24.8.0
+isort==5.13.2
+ruff==0.6.9
+pytest==8.2.0
+pre-commit==3.8.0
